@@ -2,7 +2,7 @@
 
 ### Delivery Manager
 
-- [x] Owns end-to-end delivery of the project
+- [ ] Owns end-to-end delivery of the project
 - [ ] Owns project delivery plan
 
 ### Software Architect
