@@ -56,6 +56,7 @@ Make sure you have configured your user with Git. This information will be used 
 git config --global user.name "Your Fullname"
 git config --global user.email "Your company Email"
 ```
+<a href="https://git-scm.com/download/win" target="_blank">Git bash</a>
 
 Windows users should use [Git bash](https://git-scm.com/download/win){:target="_blank"} for better command-line experience.
 
