@@ -3,3 +3,4 @@
 * [Onboarding](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding)
 * [Development Process](https://github.com/sinafarzan/My_Wiki_Template/wiki/Development_Process)
 * [Software Architecture](https://github.com/sinafarzan/My_Wiki_Template/wiki/Software_Architecture)
+* [Design Docs](https://github.com/sinafarzan/My_Wiki_Template/wiki/Design_Docs)
