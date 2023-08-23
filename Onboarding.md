@@ -31,7 +31,7 @@ Below is the table of important events with their timing.
 | Date: 21.08.2023 | 02:45 pm to 03:00 pm CET | [Yes/Optional] | impediment 1 <br> impediment 2 <br> |
 
 
-# [Project] Tools
+# Project Tools
 
 Please install following tools:
 
