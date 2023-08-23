@@ -26,9 +26,10 @@ Team using ***MS-Teams*** for communication. We are available on ***Daily Scrum 
 
 Below is the table of important events with their timing.
 
-| Daily Scrum       | Time                     | Required       | Impediments to discuss |
-| ------------- | ------------------------ | -------------- | ---------------------- | 
-| Date: 21.08.2023 | 02:45 pm to 03:00 pm CET | [Yes/Optional] | impediment 1 <br> impediment 2 <br> |
+| Event       | Time                     | Required       |
+| ------------- | ------------------------ | -------------- |
+| [Daily Scrum] | [02:45 pm to 03:00 pm CET] | [Yes] |
+| [...] | ... to ... CET| [Optional |
 
 
 # Project Tools
@@ -38,10 +39,9 @@ Please install following tools:
 
 | Tool               | Version   | Required       |
 | ------------------ | --------- | -------------- |
-| Visual Studio 2022 with Git-Add on | 17.7.1 | Yes |
+| Visual Studio 2022 with Git Add-on | 17.7.2 | Yes |
 | MS SQL Server Management Studio | 19.0.2 | Optional |
 | Git Bash | 2.40.1 | Optional |
-
 
 
 # Development Environment
