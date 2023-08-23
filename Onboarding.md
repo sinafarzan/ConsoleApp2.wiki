@@ -46,7 +46,7 @@ Please install following tools:
 
 # Development Environment
 
-All developers should have [tools](./01-tools) mentioned here installed on their machine.
+All developers should have tools mentioned here installed on their machine.
 
 ## Git command-line configuration
 
@@ -54,10 +54,10 @@ Make sure you have configured your user with Git. This information will be used 
 
 ```
 git config --global user.name "Your Fullname"
-git config --global user.email "Your Xebia Email"
+git config --global user.email "Your company Email"
 ```
 
-Windows users should use Git bash for better command-line experience.
+Windows users should use [Git bash](https://git-scm.com/download/win) for better command-line experience.
 
 If you are not well-versed with Git then you can read the [tutorial](https://github.com/shekhargulati/git-the-missing-tutorial).
 
