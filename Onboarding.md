@@ -6,11 +6,31 @@ Onboarding resources:
 
 | Doc | Overview |
 |--|--|
-| [Engineering Team Introduction](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding#here)|  |
+| [Engineering Team Introduction](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding#Engineering Team Introduction)|  |
 | [Engineering Team Introduction](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding#there) | A brief introduction |
 | [Tools](./02-tools.md) | Tools you will need to install on your machine |
 | [Development Machine Setup](./03-development-machine-setup.md) | Development machine setup for this project |
 | [Accounts](./04-accounts.md) | Accounts you will need access to |
+
+
+# Engineering Team Introduction
+
+## Work Hours
+
+Team work from [X] to [Y] in [Timezone].
+
+## Communication
+
+Team using ***MS-Teams*** for communication. We are available on ***Daily Scrum Meeting***.
+
+## Important Meetings
+
+Below is the table of important events with their timing.
+
+| Daily Scrum       | Time                     | Required       | Impediments to discuss |
+| ------------- | ------------------------ | -------------- | ---------------------- | 
+| Date: 21.08.2023 | 02:45 pm to 03:00 pm CET | [Yes/Optional] | impediment 1 <br> impediment 2 <br> |
+
 
 
 dfdfdf
