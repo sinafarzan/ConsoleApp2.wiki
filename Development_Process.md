@@ -1,4 +1,4 @@
-## Development Process
+# Development Process
 
 The application is developed using modified Feature model. Developers cannot commit to **master** branch.  All features are developed in feature branches. A feature can then be merged into master using Pull/merge request.
 
