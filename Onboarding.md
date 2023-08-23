@@ -9,7 +9,7 @@ Onboarding resources:
 | [Engineering Team Introduction](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding#engineering-team-introduction)| A brief introduction |
 | [Tools](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding#project-tools) | Tools you will need to install on your machine |
 | [Development Machine Setup](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding#development-environment) | Development machine setup for this project |
-| [Accounts](./04-accounts.md) | Accounts you will need access to |
+| [Accounts](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding#accounts) | Accounts you will need access to |
 
 
 # Engineering Team Introduction
@@ -87,113 +87,8 @@ To build the application please run following command.
 [BUILD CMD]
 ```
 
+# Accounts
+For a new team member we need access to following services.
 
-
-dfdfdf
-dfdfdfdf
-
-dfdfdfd
-
-
-dfdfdfdf
-
-dfddfdfd
-
-dfdfdfdfdf
-
-
-dfdfdfdf
-
-
-dfdfdf
-
-dfdfdf
-
-dfdfdfd
-
-dfdfdfdf
-
-
-dfdfddf
-
-dfdfdfd
-
-
-dfdfdfdf
-
-
-dfdfdfd
-
-dfdfdfdf
-dfdfdfdfdf
-
-dfdfdf
-
-dfdfdfdf
-
-dfdfdfdf
-
-dfdfdfdfdf
-dfdffdf
-
-dffdfdfdf
-
-dfdfdfdf
-
-dfdfdfdf
-
-
-dfdfdf
-
-
-dfdfdf
-
-dfdfdfdf
-
-dfdfdfdfd
-
-dfdfdfdf
-
-dfdfdf
-
-dfdfdfdfdf
-
-dfdfdfdf
-
-
-# here
-
-dfdfdf
-
-
-dfddfdf
-
-
-dfdfdfdf
-
-dfdfdfdf
-
-
-dfdfdfdf
-
-dfdfdfdf
-
-dfdfdf
-
-
-dfdfdf
-
-
-dfdfdfdfd
-
-dfdfdfdf
-
-dfdfdfdf
-
-dfdfdfdf
-
-dfdfdfdfd
-
-dfdfdf
-
-# there
+Service	Details	Required
+[Service 1]	[Follow these steps to get a new account]	[Yes/No]
