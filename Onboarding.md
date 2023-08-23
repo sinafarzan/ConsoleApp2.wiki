@@ -57,7 +57,7 @@ git config --global user.name "Your Fullname"
 git config --global user.email "Your company Email"
 ```
 
-Windows users should use [Git bash](https://git-scm.com/download/win) for better command-line experience.
+Windows users should use [Git bash](https://git-scm.com/download/win){:target="_blank"} for better command-line experience.
 
 If you are not well-versed with Git then you can read the [tutorial](https://github.com/shekhargulati/git-the-missing-tutorial).
 
