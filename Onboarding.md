@@ -31,6 +31,7 @@ Below is the table of important events with their timing.
 | [Daily Scrum] | [02:45 pm to 03:00 pm CET] | [Yes] |
 | [...] | ... to ... CET| [Optional |
 
+<br>
 
 # Project Tools
 
@@ -43,6 +44,7 @@ Please install following tools:
 | MS SQL Server Management Studio | 19.0.2 | Optional |
 | Git Bash | 2.40.1 | Optional |
 
+<br>
 
 # Development Environment
 
@@ -56,9 +58,7 @@ Make sure you have configured your user with Git. This information will be used 
 git config --global user.name "Your Fullname"
 git config --global user.email "Your company Email"
 ```
-<a href="https://git-scm.com/download/win" target="_blank">Git bash</a>
-
-Windows users should use [Git bash](https://git-scm.com/download/win){:target="_blank"} for better command-line experience.
+Windows users should use [Git bash](https://git-scm.com/download/win) for better command-line experience.
 
 If you are not well-versed with Git then you can read the [tutorial](https://github.com/shekhargulati/git-the-missing-tutorial).
 
