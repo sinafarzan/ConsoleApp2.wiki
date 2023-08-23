@@ -6,13 +6,13 @@ Onboarding resources:
 
 | Doc | Overview |
 |--|--|
-| [Engineering Team Introduction](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding#Engineering-Team-Introduction)| A brief introduction |
+| [Engineering Team Introduction](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding#engineering-team-introduction)| A brief introduction |
 | [Tools](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding#project-tools) | Tools you will need to install on your machine |
 | [Development Machine Setup](./03-development-machine-setup.md) | Development machine setup for this project |
 | [Accounts](./04-accounts.md) | Accounts you will need access to |
 
 
-# Engineering-Team-Introduction
+# Engineering Team Introduction
 
 ## Work Hours
 
