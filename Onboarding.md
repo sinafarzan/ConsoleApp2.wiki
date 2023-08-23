@@ -68,7 +68,7 @@ If you are not well-versed with Git then you can read the [tutorial](https://git
 
 ## Connecting to Github using SSH
 
-[here](./02-connecting_with_ssh)
+[here](./connecting_with_ssh)
 
 Refer to this [link](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh) to setup SSH for your Github account.
 
