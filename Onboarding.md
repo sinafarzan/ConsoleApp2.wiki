@@ -64,7 +64,7 @@ If you are not well-versed with Git then you can read the [tutorial](https://git
 
 ## Connecting to Github using HTTPS:
 
-[here](./02-connection_with_https)
+[here](./connection_with_https)
 
 ## Connecting to Github using SSH
 
