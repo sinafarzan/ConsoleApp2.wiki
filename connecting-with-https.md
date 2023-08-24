@@ -2,7 +2,7 @@
 ```
 git remote -v 
 ```
-2. set “origin” as abbreviation for remote git repository:
+2. if an emtpy output then set “origin” as abbreviation for remote git repository:
 
 ```
 git remote add origin <URL of Project in GitHub> 
