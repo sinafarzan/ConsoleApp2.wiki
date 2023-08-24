@@ -62,9 +62,9 @@ Windows users should use [Git bash](https://git-scm.com/download/win) for better
 
 If you are not well-versed with Git then you can read the [tutorial](https://github.com/shekhargulati/git-the-missing-tutorial).
 
-## Connecting to Github using [HTTPS](./connecting_with_https)
+## Connecting to Github using [HTTPS](./connecting-with-https)
 
-## Connecting to Github using [SSH](./connecting_with_ssh)
+## Connecting to Github using [SSH](./connecting-with-ssh)
 
 Refer to this [link](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh) to setup SSH for your Github account.
 
