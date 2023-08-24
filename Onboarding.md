@@ -56,6 +56,7 @@ All developers should have tools mentioned here installed on their machine.
 ![](https://github.com/sinafarzan/My_Wiki_Template/blob/master/images/git_menu.png)
 
 
+![](./blob/master/images/git_menu.png)
 
 ## 2. Git command-line configuration
 
