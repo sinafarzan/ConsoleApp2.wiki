@@ -54,9 +54,7 @@ All developers should have tools mentioned here installed on their machine.
 * create a local and remote git repository in one step
 
 
-![bild](https://github.com/sinafarzan/My_Wiki_Template/images/git_menu.jpg)
-
-<img src="https://github.com/sinafarzan/My_Wiki_Template/images/git_menu.jpg">
+[[https://github.com/sinafarzan/My_Wiki_Template/images/git_menu.jpg]]
 
 
 ## 2. Git command-line configuration
