@@ -53,7 +53,11 @@ All developers should have tools mentioned here installed on their machine.
 ## 1. Git configuration with Visual Studio 2022
 * create a local and remote git repository in one step
 
-<img src="/images/myimage.png">
+[[./images/git_menu.png]]
+
+<img src="./images/git_menu.png">
+
+<img src="/images/git_menu.png">
 
 
 ## 2. Git command-line configuration
