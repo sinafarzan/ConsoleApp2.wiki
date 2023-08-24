@@ -50,7 +50,11 @@ Please install following tools:
 
 All developers should have tools mentioned here installed on their machine.
 
-## Git command-line configuration
+1. ## Git configuration with Visual Studio 2022
+
+
+
+2. ## Git command-line configuration
 
 Make sure you have configured your user with Git. This information will be used by Git.
 
