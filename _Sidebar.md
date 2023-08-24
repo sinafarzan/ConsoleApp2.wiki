@@ -1,6 +1,6 @@
 * [Team Structure](https://github.com/sinafarzan/My_Wiki_Template/wiki/team-structure)
 * [Responsibles](https://github.com/sinafarzan/My_Wiki_Template/wiki/responsibles)
-* [Onboarding](https://github.com/sinafarzan/My_Wiki_Template/wiki/Onboarding)
+* [Onboarding](https://github.com/sinafarzan/My_Wiki_Template/wiki/onboarding)
 * [Development Process](https://github.com/sinafarzan/My_Wiki_Template/wiki/Development_Process)
 * [Software Architecture](https://github.com/sinafarzan/My_Wiki_Template/wiki/Software_Architecture)
 * [Design Docs](https://github.com/sinafarzan/My_Wiki_Template/wiki/Design_Docs)
