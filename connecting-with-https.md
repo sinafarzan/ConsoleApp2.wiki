@@ -1,3 +1,13 @@
+1. check for remote repository address:
 ```
-git remote add origin <URL of Project in GitHub> --> set “origin” as abbreviation for remote git repository
+git remote -v 
+```
+2. set “origin” as abbreviation for remote git repository:
+
+```
+git remote add origin <URL of Project in GitHub> 
+```
+3. check again for remote repository address:
+```
+git remote -v 
 ```
