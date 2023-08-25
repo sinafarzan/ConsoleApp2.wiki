@@ -67,7 +67,7 @@ during setup of git repository the https connection to remote gets created autom
 
 ![](https://github.com/sinafarzan/My_Wiki_Template/blob/master/images/git_repository_settings_general.png)
 
-![](https://github.com/sinafarzan/My_Wiki_Template/blob/master/images/git_repository_settings_remote.png)
+![](https://github.com/sinafarzan/My_Wiki_Template/blob/master/images/git_repository_settings_remotes.png)
 
 
 
