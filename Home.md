@@ -1,4 +1,4 @@
-# [Project] Wiki Template
+# [Project] Wiki Template2
 
 This is a wiki template. Here comes the description of the project.
 
