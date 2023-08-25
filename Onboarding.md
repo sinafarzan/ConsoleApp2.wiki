@@ -55,8 +55,19 @@ All developers should have tools mentioned here installed on their machine.
 
 ![](https://github.com/sinafarzan/My_Wiki_Template/blob/master/images/git_menu.png)
 
-
 ![](https://github.com/sinafarzan/My_Wiki_Template/blob/master/images/create_git_repository.png)
+
+### Connecting to Github using [HTTPS](./connecting-with-https)
+
+during setup of git repository the https connection to remote gets created automatically as Example below shows:
+
+
+
+
+
+
+
+
 
 ## 2. Git command-line configuration
 
