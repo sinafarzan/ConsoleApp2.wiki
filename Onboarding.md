@@ -57,9 +57,9 @@ All developers should have tools mentioned here installed on their machine.
 
 ![](https://github.com/sinafarzan/My_Wiki_Template/blob/master/images/create_git_repository.png)
 
-### Connecting to Github using [HTTPS](./connecting-with-https)
+### Connecting to Github using [HTTPS](./connecting-with-https-VS2022)
 
-during setup of git repository the https connection to remote gets created automatically as Example below shows:
+During setup of git repository the https connection to remote gets created automatically as Example below shows:
 
 ![](https://github.com/sinafarzan/My_Wiki_Template/blob/master/images/git_settings.png)
 
